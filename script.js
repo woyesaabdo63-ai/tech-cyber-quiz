@@ -2,7 +2,6 @@ const quizData = {
     cybersecurity: {
         icon: "🔐",
         name: "Cybersecurity",
-        desc: "Phishing, Encryption, Attacks & Defense",
         questions: [
             { question: "Which attack tricks users into revealing sensitive info through fake emails or websites?", options: ["DDoS Attack", "SQL Injection", "Phishing", "Brute Force"], answer: 2, explanation: "Phishing disguises malicious links or messages as trustworthy entities to steal credentials." },
             { question: "What does '2FA' stand for in account security?", options: ["Two-Firewall Access", "Two-Factor Authentication", "Total File Authorization", "Transfer File Algorithm"], answer: 1, explanation: "Two-Factor Authentication adds a second verification step beyond a password." },
@@ -19,7 +18,6 @@ const quizData = {
     webdev: {
         icon: "💻",
         name: "Web Development",
-        desc: "HTML, CSS, JavaScript & Web APIs",
         questions: [
             { question: "Which HTML tag is used to link an external JavaScript file?", options: ["<js>", "<script>", "<link>", "<javascript>"], answer: 1, explanation: "The <script src='file.js'></script> tag embeds or links executable JavaScript." },
             { question: "What does CSS stand for?", options: ["Creative Style Sheets", "Cascading Style Sheets", "Computer Style Syntax", "Colorful System Styles"], answer: 1, explanation: "CSS stands for Cascading Style Sheets, used to style and layout web pages." },
@@ -36,7 +34,6 @@ const quizData = {
     networking: {
         icon: "🌐",
         name: "Networking & Protocols",
-        desc: "IP, DNS, VPN, Firewalls & Ports",
         questions: [
             { question: "What does 'DNS' stand for?", options: ["Data Network System", "Domain Name System", "Digital Node Server", "Dynamic Network Security"], answer: 1, explanation: "DNS translates domain names (like google.com) into IP addresses." },
             { question: "What is the primary function of a VPN?", options: ["Boost Wi-Fi signal", "Encrypt traffic and mask your IP address", "Block all ads", "Increase RAM"], answer: 1, explanation: "A Virtual Private Network creates an encrypted tunnel for your internet traffic." },
@@ -53,9 +50,9 @@ const quizData = {
     cloud_db: {
         icon: "☁️",
         name: "Cloud & Databases",
-        desc: "SQL, NoSQL, Docker & Cloud Computing",
         questions: [
             { question: "What does 'SQL' stand for?", options: ["Structured Query Language", "Simple Question Logic", "Server Quality Level", "System Query Link"], answer: 0, explanation: "SQL is the standard language for managing relational databases." },
             { question: "Which SQL command is used to retrieve data from a database?", options: ["GET", "FETCH", "SELECT", "EXTRACT"], answer: 2, explanation: "The SELECT statement queries and retrieves data from tables." },
             { question: "What is 'Docker' primarily used for?", options: ["Editing videos", "Packaging apps into lightweight containers", "Designing logos", "Scanning viruses"], answer: 1, explanation: "Docker packages software into isolated containers." },
             { question: "Which of the following is a NoSQL document database?", options: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"], answer: 2, explanation: "MongoDB stores data in flexible, JSON-like documents." },
+            { question: "What does 'SaaS' stand for in cloud computing?", options: ["Server as a System", "Software as a Service", "Storage and Security", "System as a Solution"], answer: 1, explanation: "Software as a Service delivers cloud-hosted applications over the internet." },
