@@ -1,79 +1,126 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="impact-site-verification" value="b40442e7-6874-4835-93f4-66ff073f7bc3">
-<title>CyberTech QuizPro</title>
+<title>CyberTech QuizPro | 50 Tech & Cybersecurity Questions</title>
 <style>
-body{background:#0f172a;color:#fff;font-family:sans-serif;text-align:center;padding:20px}
-.box{max-width:600px;margin:auto;background:#1e293b;padding:25px;border-radius:12px}
-button{display:block;width:100%;padding:14px;margin:10px 0;font-size:16px;font-weight:bold;border:none;border-radius:8px;cursor:pointer;background:#2563eb;color:#fff}
+body{background:#0f172a;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:15px}
+.ad{max-width:740px;margin:10px auto;background:#1e293b;border:1px solid #334155;border-radius:8px;padding:6px;overflow:hidden}
+.ad-tag{font-size:11px;color:#64748b;display:block;margin-bottom:4px;text-transform:uppercase}
+.box{max-width:650px;margin:15px auto;background:#1e293b;padding:28px;border-radius:14px;border:1px solid #334155}
+h1{color:#38bdf8;margin-bottom:8px;font-size:26px}
+.sub{color:#94a3b8;margin-bottom:18px;font-size:15px}
+button{display:block;width:100%;padding:14px;margin:10px 0;font-size:16px;font-weight:bold;border:none;border-radius:10px;cursor:pointer;background:#2563eb;color:#fff;transition:.2s}
 button:hover{background:#1d4ed8}
-.opt{background:#0f172a;border:2px solid #334155;text-align:left}
-.ok{background:#059669!important;border-color:#10b981}
-.no{background:#dc2626!important;border-color:#ef4444}
+.opt{background:#0f172a;border:2px solid #334155;text-align:left;font-weight:500}
+.opt:hover:not(:disabled){border-color:#38bdf8}
+.ok{background:#059669!important;border-color:#10b981!important}
+.no{background:#dc2626!important;border-color:#ef4444!important}
+.exp{background:#0f172a;border-left:4px solid #38bdf8;padding:12px;margin-top:14px;text-align:left;font-size:14px;color:#cbd5e1;border-radius:6px}
+.meta{display:flex;justify-content:space-between;background:#0f172a;padding:10px 14px;border-radius:8px;margin-bottom:15px;font-weight:bold;color:#fbbf24}
+.aff{background:#0f172a;border:1px solid #38bdf8;padding:16px;border-radius:10px;margin:18px 0}
+.aff a{display:block;background:#ea580c;color:#fff;text-decoration:none;padding:13px;border-radius:8px;font-weight:bold;margin-top:10px}
+.share{background:#059669}
+.back{background:#334155}
 .hide{display:none}
 </style>
 </head>
 <body>
+
+<div class="ad">
+<span class="ad-tag">Advertisement</span>
+<script>atOptions={'key':'b952e51d398c24ca32ee0f9ed31dde0d','format':'iframe','height':90,'width':728,'params':{}};</script>
+<script data-cfasync="false" src="https://bauval.org"></script>
+</div>
+
 <div class="box">
-<h2>🛡️ CyberTech QuizPro</h2>
+<h1>🛡️ CyberTech QuizPro</h1>
+<p class="sub">50 Expert Tech Questions • 5 Categories • 30s Per Question</p>
+
 <div id="home">
-<p>Select a Category:</p>
-<button onclick="play('cyber')">🔐 Cybersecurity (5 Questions)</button>
-<button onclick="play('web')">💻 Web Development (5 Questions)</button>
-<button onclick="play('net')">🌐 Networking (5 Questions)</button>
+<button onclick="play('cyber')">🔐 Cybersecurity (10 Questions)</button>
+<button onclick="play('web')">💻 Web Development (10 Questions)</button>
+<button onclick="play('net')">🌐 Networking & Protocols (10 Questions)</button>
+<button onclick="play('cloud')">☁️ Cloud & Databases (10 Questions)</button>
+<button onclick="play('ai')">🤖 AI & Computer Science (10 Questions)</button>
 </div>
 
 <div id="quiz" class="hide">
-<p>⏱️ Time: <span id="t">30</span>s | Score: <span id="s">0</span></p>
-<h3 id="q"></h3>
+<div class="meta">
+<span id="cat-name"></span>
+<span>⏱️ <span id="t">30</span>s</span>
+<span>Score: <span id="s">0</span></span>
+</div>
+<h3 id="q" style="text-align:left;margin-bottom:15px;line-height:1.4"></h3>
 <div id="opts"></div>
+<div id="exp" class="exp hide"></div>
 <button id="nxt" class="hide" onclick="next()">Next Question →</button>
 </div>
 
 <div id="end" class="hide">
-<h3>🎉 Completed!</h3>
-<p id="res" style="font-size:22px;color:#38bdf8"></p>
-<button onclick="location.reload()">🏠 Back to Home</button>
+<h2>🎉 Quiz Completed!</h2>
+<p id="res" style="font-size:26px;font-weight:bold;color:#38bdf8;margin:12px 0"></p>
+<div class="aff">
+<h3 style="color:#38bdf8">🚀 Level Up Your Tech Career</h3>
+<p style="font-size:14px;color:#cbd5e1;margin-top:6px">Practice real-world Cybersecurity & Coding labs hands-on today.</p>
+<a href="https://tryhackme.com" target="_blank" rel="noopener">Start Free Hands-On Labs →</a>
+</div>
+<button class="share" onclick="share()">📤 Share Result & Challenge Friends</button>
+<button onclick="play(curCat)">🔁 Retry This Category</button>
+<button class="back" onclick="location.reload()">🏠 Back to All Categories</button>
 </div>
 </div>
 
-<div style="margin-top:20px">
+<div class="ad">
+<span class="ad-tag">Sponsored</span>
 <script>atOptions={'key':'b952e51d398c24ca32ee0f9ed31dde0d','format':'iframe','height':90,'width':728,'params':{}};</script>
 <script data-cfasync="false" src="https://bauval.org"></script>
 </div>
 
 <script>
 const data={
-cyber:[
-{q:"Fake email attack is called?",o:["DDoS","Phishing","SQLi","VPN"],a:1},
-{q:"What does 2FA stand for?",o:["Two-Factor Authentication","Two-Firewall App","Total File Access","Tech File Auth"],a:0},
-{q:"Malware that locks files for money?",o:["Spyware","Adware","Ransomware","Trojan"],a:2},
-{q:"Tool for network packet analysis?",o:["Wireshark","Photoshop","Excel","Docker"],a:0},
-{q:"What does XSS stand for?",o:["Cross-Site Scripting","XML Sync","X-Ray Scan","Extra Security"],a:0}
-],
-web:[
-{q:"Tag used for JavaScript?",o:["script","link","css","js"],a:0},
-{q:"What does CSS stand for?",o:["Cascading Style Sheets","Creative Style","Computer Syntax","Color System"],a:0},
-{q:"HTTP code for Not Found?",o:["200","404","500","301"],a:1},
-{q:"Constant keyword in JS?",o:["var","let","const","static"],a:2},
-{q:"What does JSON stand for?",o:["JavaScript Object Notation","Java Output","Joined Server","Java Source"],a:0}
-],
-net:[
-{q:"What does DNS stand for?",o:["Domain Name System","Data Net","Digital Server","Dynamic Net"],a:0},
-{q:"Standard port for HTTPS?",o:["80","443","21","22"],a:1},
-{q:"Device that routes packets?",o:["Hub","Router","Monitor","Mouse"],a:1},
-{q:"Default port for SSH?",o:["22","80","443","25"],a:0},
-{q:"Localhost IP address?",o:["127.0.0.1","192.168.1.1","10.0.0.1","8.8.8.8"],a:0}
-]
-};
-let list=[],i=0,sc=0,tm=30,iv;
-function play(c){list=data[c];i=0;sc=0;document.getElementById("home").className="hide";document.getElementById("quiz").className="";showQ()}
-function showQ(){clearInterval(iv);tm=30;document.getElementById("t").innerText=tm;document.getElementById("s").innerText=sc;document.getElementById("q").innerText=(i+1)+". "+list[i].q;document.getElementById("nxt").className="hide";let h="";list[i].o.forEach((x,idx)=>{h+='<button class="opt" onclick="pick('+idx+',this)">'+x+'</button>'});document.getElementById("opts").innerHTML=h;iv=setInterval(()=>{tm--;document.getElementById("t").innerText=tm;if(tm<=0){clearInterval(iv);pick(-1,null)}},1000)}
-function pick(idx,btn){clearInterval(iv);let c=list[i].a;let all=document.querySelectorAll(".opt");all.forEach((b,k)=>{b.disabled=true;if(k===c)b.classList.add("ok")});if(idx===c){sc++;document.getElementById("s").innerText=sc}else if(btn){btn.classList.add("no")}document.getElementById("nxt").className=""}
-function next(){i++;if(i<list.length)showQ();else{document.getElementById("quiz").className="hide";document.getElementById("end").className="";document.getElementById("res").innerText="Your Score: "+sc+" / "+list.length}}
-</script>
-</body>
-</html>
+cyber:{name:"🔐 Cybersecurity",q:[
+{q:"Which attack tricks users into revealing passwords via fake emails?",o:["DDoS","Phishing","SQL Injection","Brute Force"],a:1,e:"Phishing disguises fake links/emails as trusted sources."},
+{q:"What does 2FA stand for?",o:["Two-Factor Authentication","Two-Firewall Access","Total File Auth","Transfer File App"],a:0,e:"2FA adds a second security step beyond a password."},
+{q:"Malware that locks files and demands payment?",o:["Spyware","Adware","Ransomware","Trojan"],a:2,e:"Ransomware encrypts victim files and demands ransom."},
+{q:"Which attack injects malicious SQL queries into input fields?",o:["XSS","CSRF","SQL Injection","Overflow"],a:2,e:"SQL Injection manipulates backend databases."},
+{q:"Purpose of hashing passwords in a database?",o:["Compress files","Convert passwords into irreversible strings","Speed up login","Encrypt emails"],a:1,e:"Hashing creates one-way strings so real passwords stay hidden."},
+{q:"What does XSS stand for?",o:["XML Security","Cross-Site Scripting","External Sync","X-Ray Scan"],a:1,e:"Cross-Site Scripting injects malicious scripts into web pages."},
+{q:"What is a Zero-Day vulnerability?",o:["0-day virus","Flaw unknown to vendor with no patch yet","Expired SSL","Firewall bug"],a:1,e:"Hackers exploit zero-days before vendors release a fix."},
+{q:"Attack that floods a server with massive traffic?",o:["MITM","DDoS","Keylogging","Spoofing"],a:1,e:"DDoS overwhelms servers using botnets."},
+{q:"Principle of Least Privilege means?",o:["Admin for all","Minimum access needed for the job","No passwords","Guest access"],a:1,e:"Users only get permissions essential for their work."},
+{q:"Popular tool for network packet analysis?",o:["Photoshop","Wireshark","Docker","Notepad"],a:1,e:"Wireshark inspects live network packets."}
+]},
+web:{name:"💻 Web Development",q:[
+{q:"HTML tag used to run JavaScript?",o:["script","link","css","js"],a:0,e:"The script tag embeds or links JavaScript."},
+{q:"What does CSS stand for?",o:["Cascading Style Sheets","Creative Style","Computer Syntax","Color System"],a:0,e:"CSS styles the layout and design of web pages."},
+{q:"HTTP status code for Page Not Found?",o:["200","404","500","301"],a:1,e:"404 means the requested page does not exist."},
+{q:"Keyword for constant variable in JS?",o:["var","let","const","static"],a:2,e:"const prevents variable reassignment."},
+{q:"Best CSS layout for 2D rows and columns?",o:["Flexbox","CSS Grid","Float","Block"],a:1,e:"CSS Grid handles 2-dimensional layouts."},
+{q:"What does DOM stand for?",o:["Document Object Model","Data Mode","Digital Method","Display Manager"],a:0,e:"DOM represents the HTML structure for JavaScript."},
+{q:"HTTP method used to submit form data to create a resource?",o:["GET","POST","DELETE","HEAD"],a:1,e:"POST sends data to create new resources."},
+{q:"What does JSON stand for?",o:["JavaScript Object Notation","Java Output","Joined Server","Java Source"],a:0,e:"JSON is a lightweight data exchange format."},
+{q:"HTML attribute for alternative image text?",o:["title","src","alt","href"],a:2,e:"alt provides text when images fail to load."},
+{q:"Purpose of localStorage in JavaScript?",o:["Server storage","Save data in browser with no expiration","Cache CSS","Encrypt cookies"],a:1,e:"localStorage persists data in the user's browser."}
+]},
+net:{name:"🌐 Networking & Protocols",q:[
+{q:"What does DNS stand for?",o:["Domain Name System","Data Net","Digital Server","Dynamic Net"],a:0,e:"DNS converts domain names into IP addresses."},
+{q:"Primary function of a VPN?",o:["Boost Wi-Fi","Encrypt traffic and mask IP address","Block ads","Add RAM"],a:1,e:"VPN creates an encrypted tunnel for internet traffic."},
+{q:"Standard port for secure HTTPS?",o:["80","443","21","22"],a:1,e:"HTTPS uses port 443 for encrypted web traffic."},
+{q:"What does IP in IP Address stand for?",o:["Internet Protocol","Internal Process","Interface Port","Internet Provider"],a:0,e:"IP governs packet addressing and routing."},
+{q:"Device that routes packets between networks?",o:["Hub","Router","Switch","Repeater"],a:1,e:"Routers forward data across different networks."},
+{q:"Default port for SSH?",o:["22","80","443","25"],a:0,e:"SSH uses TCP port 22 for secure remote login."},
+{q:"How many bits are in an IPv4 address?",o:["16 bits","32 bits","64 bits","128 bits"],a:1,e:"IPv4 addresses are 32 bits long."},
+{q:"Protocol that automatically assigns IP addresses?",o:["DNS","DHCP","FTP","SMTP"],a:1,e:"DHCP leases IP addresses automatically."},
+{q:"Localhost IPv4 loopback address?",o:["127.0.0.1","192.168.1.1","10.0.0.1","8.8.8.8"],a:0,e:"127.0.0.1 points back to your own device."},
+{q:"OSI layer responsible for IP routing?",o:["Physical","Data Link","Network Layer","Transport"],a:2,e:"Layer 3 (Network) handles IP addressing and routing."}
+]},
+cloud:{name:"☁️ Cloud & Databases",q:[
+{q:"What does SQL stand for?",o:["Structured Query Language","Simple Logic","Server Level","System Link"],a:0,e:"SQL is used to manage relational databases."},
+{q:"SQL command used to retrieve data?",o:["GET","FETCH","SELECT","PULL"],a:2,e:"SELECT queries records from database tables."},
+{q:"Tool used to package apps into containers?",o:["Word","Docker","Paint","VLC"],a:1,e:"Docker isolates applications inside lightweight containers."},
+{q:"Which is a NoSQL document database?",o:["PostgreSQL","MySQL","MongoDB","SQLite"],a:2,e:"MongoDB stores flexible JSON-like documents."},
+{q:"What does SaaS stand for?",o:["Software as a Service","Server System","Storage Security","System Solution"],a:0,e:"SaaS delivers cloud software over the internet."},
+{q:"Key that uniquely identifies each row in a table?",o:["Foreign Key","Primary Key","Index Key","Super Link"],a:1,e:"Primary Key ensures every row is unique."},
