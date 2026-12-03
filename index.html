@@ -3,32 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech & Cybersecurity Quiz</title>
+    <meta name="description" content="Test your Cybersecurity, Web Development, Networking, Cloud, and AI skills with 50 interactive tech quiz questions.">
+    <title>CyberTech QuizPro | 50 Tech & Cybersecurity Questions</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="quiz-container">
-        <div class="quiz-header">
-            <h2>Tech & Cyber Quiz</h2>
-            <div class="timer">Time Left: <span id="time">15</span>s</div>
-        </div>
-        
-        <div id="quiz-box">
-            <h3 id="question">Question goes here</h3>
-            <div id="options" class="options-grid">
-                <!-- Options will be loaded here by JS -->
-            </div>
-            <p id="explanation" class="explanation hidden"></p>
-            <button id="next-btn" class="btn hidden">Next Question</button>
-        </div>
+    <header class="navbar">
+        <div class="logo" onclick="showSection('home')">🛡️ CyberTech <span>QuizPro</span></div>
+        <nav>
+            <button class="nav-link" onclick="showSection('home')">Home</button>
+            <button class="nav-link" onclick="showSection('about')">About</button>
+            <button class="nav-link" onclick="showSection('privacy')">Privacy</button>
+        </nav>
+    </header>
 
-        <div id="result-box" class="hidden">
-            <h2>Quiz Completed!</h2>
-            <p id="score-text"></p>
-            <button id="share-btn" class="btn share">Share Result</button>
-            <button id="restart-btn" class="btn">Try Again</button>
+    <!-- TOP AD BANNER SLOT (Adsterra 728x90 or 320x50) -->
+    <div class="ad-container">
+        <span class="ad-label">Advertisement</span>
+        <div id="top-ad-slot" class="ad-box">
+            <!-- PASTE ADSTERRA TOP BANNER SCRIPT HERE -->
+        <script>    
+  atOptions = {
+    'key' : 'b952e51d398c24ca32ee0f9ed31dde0d',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/b952e51d398c24ca32ee0f9ed31dde0d"></script></p>
         </div>
     </div>
+
+    <main class="container">
+        <!-- HOME / CATEGORY SELECTION -->
+        <section id="home-section" class="card">
+            <div class="hero">
+                <h1>Master Tech & Cybersecurity</h1>
+                <p>50 expert-curated questions across 5 core tech domains. Pick a category and test your skills!</p>
+            </div>
+            
+            <div class="stats-bar">
+                <span>📚 5 Categories</span>
+                <span>❓ 50 Questions</span>
+                <span>⏱️ 15s Per Question</span>
+            </div>
+
+            <h3 class="section-title">Select a Category to Begin:</h3>
+            <div id="category-grid" class="category-grid"></div>
+        </section>
+
+        <!-- QUIZ BOX -->
+        <section id="quiz-section" class="card hidden">
+            <div class="quiz-top">
+                <span id="category-badge" class="badge">Category</span>
+                <div class="timer" id="timer-box">⏱️ <span id="time">15</span>s</div>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="quiz-meta">
+                <span id="question-count">Question 1 of 10</span>
+                <span id="live-score">Score: 0</span>
+            </div>
+
+            <h2 id="question">Question goes here</h2>
+            <div id="options" class="options-grid"></div>
+
+            <div id="explanation-box" class="explanation hidden"></div>
+            <button id="next-btn" class="btn primary hidden">Next Question →</button>
+        </section>
+
+        <!-- RESULT BOX + AFFILIATE RECOMMENDATION -->
+        <section id="result-section" class="card hidden">
+            <div class="result-header">
+                <div id="rank-badge" class="rank-badge">🏆 Cyber Expert</div>
+                <h2>Quiz Completed!</h2>
+                <p id="score-text" class="score-display">0 / 10</p>
+                <p id="percentage-text" class="percentage">0% Accuracy</p>
+                <p id="feedback-text" class="feedback"></p>
+            </div>
+
+            <!-- AFFILIATE MONETIZATION CARD -->
+            <div class="affiliate-box">
+                <span class="aff-tag">🔥 Recommended Next Step</span>
+                <h3 id="aff-title">Level Up Your Cybersecurity Skills</h3>
+                <p id="aff-desc">Practice real-world hacking and defense labs hands-on. Start learning for free today!</p>
+                <a id="aff-link" href="https://tryhackme.com" target="_blank" rel="noopener noreferrer" class="btn aff-btn">
+                    🚀 Start Hands-On Labs Now →
+                </a>
+            </div>
+
+            <div class="action-buttons">
+                <button id="share-btn" class="btn success">📤 Share Result & Challenge Friends</button>
+                <button id="retry-btn" class="btn primary">🔁 Retry This Category</button>
+                <button onclick="showSection('home')" class="btn secondary">🏠 Back to All Categories</button>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about-section" class="card hidden text-page">
+            <h2>About CyberTech QuizPro</h2>
+            <p>CyberTech QuizPro is a free educational platform built for students, software developers, and cybersecurity enthusiasts worldwide. Each quiz provides instant feedback and clear technical explanations to help you master modern technology concepts.</p>
+            <button onclick="showSection('home')" class="btn primary">← Back to Quizzes</button>
+        </section>
+
+        <!-- PRIVACY POLICY SECTION -->
+        <section id="privacy-section" class="card hidden text-page">
+            <h2>Privacy Policy</h2>
+            <p>We respect your privacy. CyberTech QuizPro does not require registration or collect sensitive personal data. Third-party advertising partners may use cookies to display relevant advertisements based on standard browsing preferences.</p>
+            <button onclick="showSection('home')" class="btn primary">← Back to Quizzes</button>
+        </section>
+    </main>
+
+    <!-- BOTTOM AD BANNER SLOT -->
+    <div class="ad-container">
+        <span class="ad-label">Sponsored</span>
+        <div id="bottom-ad-slot" class="ad-box">
+            <!-- PASTE ADSTERRA BOTTOM BANNER SCRIPT HERE -->
+            <p class="ad-placeholder">Bottom Ad Space Ready</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 CyberTech QuizPro • Built for Global Tech Learners</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
